@@ -22,7 +22,21 @@ document.addEventListener('DOMContentLoaded', () => {
     paid: { label: 'Płatny / 1h free', color: '#EF4444' }
   };
 
-  // Strefy oznaczone na podstawie zrzutów ekranu
+  // Strefy ZIELONE (wymuszone – mają najwyższy priorytet)
+  const freeZones = [
+    { name: 'Sienkiewicza / Moniuszki / Dworcowa / PKS', lat: 51.9673, lng: 17.4988, radius: 0.0028 },
+    { name: 'Stanisława Staszica (Al. Niepodległości – Chopina)', lat: 51.9708, lng: 17.5028, radius: 0.0014 }
+  ];
+
+  // Strefy POMARAŃCZOWE (wyłącznie te ze wcześniejszych zrzutów ekranu)
+  const eveningZones = [
+    { name: 'Kościół pw. Chrystusa Króla / Paderewskiego', lat: 51.9665, lng: 17.5085, radius: 0.0012 },
+    { name: 'Skwer Pamięci / Multi Kebab', lat: 51.9690, lng: 17.4922, radius: 0.0009 },
+    { name: 'Wrocławska 41–49a (Duży Ben / Neonet)', lat: 51.9698, lng: 17.4932, radius: 0.0011 },
+    { name: 'Wrocławska 30–40 (Pl. Klinkowskiego)', lat: 51.9708, lng: 17.4942, radius: 0.0011 }
+  ];
+
+  // Strefy CZERWONE (płatne / 1h za darmo)
   const paidZones = [
     { name: 'Galeria Jarocińska / Wrocławska', lat: 51.9705, lng: 17.4985, radius: 0.0035 },
     { name: 'Śródmiejska', lat: 51.9725, lng: 17.4995, radius: 0.004 },
@@ -32,9 +46,9 @@ document.addEventListener('DOMContentLoaded', () => {
     { name: 'Wrocławska / OSM Jarocin', lat: 51.9685, lng: 17.4920, radius: 0.004 }
   ];
 
-  function matchPaidZone(coords) {
+  function matchZone(coords, zones) {
     const [lat, lng] = coords;
-    return paidZones.find(z => {
+    return zones.find(z => {
       const dLat = lat - z.lat;
       const dLng = lng - z.lng;
       return Math.sqrt(dLat * dLat + dLng * dLng) <= z.radius;
@@ -111,11 +125,20 @@ document.addEventListener('DOMContentLoaded', () => {
 
           if (!coords) return null;
 
-          const matchedZone = matchPaidZone(coords);
+          const matchedFree = matchZone(coords, freeZones);
+          const matchedEvening = matchZone(coords, eveningZones);
+          const matchedPaid = matchZone(coords, paidZones);
+
           let type = 'free';
           let feeText = 'Darmowy / brak danych o opłacie';
 
-          if (matchedZone || p.fee === 'yes') {
+          if (matchedFree) {
+            type = 'free';
+            feeText = 'Darmowy 24h (wg zgłoszenia)';
+          } else if (matchedEvening) {
+            type = 'evening';
+            feeText = 'Darmowy po 18:00 / w weekend (wg zgłoszenia)';
+          } else if (matchedPaid || p.fee === 'yes') {
             type = 'paid';
             feeText = 'Płatny lub 1. godzina za darmo (wg zgłoszenia)';
           } else if (p.fee === 'no') {
@@ -123,7 +146,16 @@ document.addEventListener('DOMContentLoaded', () => {
             feeText = 'Darmowy (OSM)';
           }
 
-          const name = p.name || p['addr:street'] || (matchedZone ? `Parking – ${matchedZone.name}` : 'Parking (OSM)');
+          const name =
+            p.name ||
+            p['addr:street'] ||
+            (matchedFree
+              ? `Parking – ${matchedFree.name}`
+              : matchedEvening
+                ? `Parking – ${matchedEvening.name}`
+                : matchedPaid
+                  ? `Parking – ${matchedPaid.name}`
+                  : 'Parking (OSM)');
           const details = [feeText];
           if (p.access) details.push(`dostęp: ${p.access}`);
           if (p.capacity) details.push(`miejsca: ${p.capacity}`);
