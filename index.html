@@ -3,70 +3,79 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>ParkujZaFree – Gdzie zaparkować za darmo?</title>
+  <title>ParkujZaFree – Jarocin i powiat jarociński</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
   <header class="navbar">
-    <div class="logo">🅿️ ParkujZaFree</div>
+    <div class="logo">🅿️ ParkujZaFree <span>Jarocin</span></div>
     <nav>
       <a href="#mapa">Mapa</a>
       <a href="#lista">Lista parkingów</a>
       <a href="#zasady">Zasady stref</a>
     </nav>
-    <button class="btn-primary">Zgłoś miejsce</button>
+    <button id="openModalBtn" class="btn-primary">Zgłoś miejsce</button>
   </header>
 
   <main class="container">
-    <h1>Gdzie zaparkować za darmo?</h1>
+    <h1>Gdzie zaparkować za darmo w Jarocinie?</h1>
+    <p class="subtitle">Mapa parkingów i stref postoju – Jarocin i powiat jarociński</p>
 
     <div class="filters">
       <button class="pill active" data-filter="all">Wszystkie</button>
       <button class="pill" data-filter="free">Darmowe 24h</button>
-      <button class="pill" data-filter="evening">Po 18:00</button>
+      <button class="pill" data-filter="evening">Po 18:00 / weekend</button>
       <button class="pill" data-filter="paid">Płatne</button>
     </div>
 
-    <section id="mapa" class="map-placeholder">
-      <p>Tu w kolejnym kroku podepniemy mapę (np. Leaflet.js z OpenStreetMap)</p>
-    </section>
+    <div id="mapa" class="map-box"></div>
 
     <section id="lista" class="parking-list">
-      <article class="card" data-type="free">
-        <div>
-          <h3>Parking przy Bibliotece Miejskiej</h3>
-          <p>150 m stąd • Bezpłatny postój bez ograniczeń czasowych.</p>
-        </div>
-        <span class="badge free">Darmowy 24h</span>
-      </article>
-
-      <article class="card" data-type="evening">
-        <div>
-          <h3>Plac Wolności (Strefa B)</h3>
-          <p>320 m stąd • Darmowy od 18:00 do 8:00 oraz w weekendy.</p>
-        </div>
-        <span class="badge evening">Po 18:00</span>
-      </article>
-
-      <article class="card" data-type="paid">
-        <div>
-          <h3>Parking przy Dworcu</h3>
-          <p>480 m stąd • Strefa płatna w dni robocze 8:00–18:00.</p>
-        </div>
-        <span class="badge paid">Płatny</span>
-      </article>
+      <h2>Lista parkingów</h2>
+      <div id="cardsContainer"></div>
     </section>
 
     <section id="zasady" class="rules">
       <h2>Zasady stref</h2>
-      <p>Zielony – bezpłatnie 24/7, żółty – darmowy wieczorem i w weekendy, czerwony – strefa płatna.</p>
+      <p>
+        <span class="dot free"></span> <strong>Zielony</strong> – bezpłatnie 24/7 &nbsp;|&nbsp;
+        <span class="dot evening"></span> <strong>Żółty</strong> – darmowy po 18:00 i w weekendy &nbsp;|&nbsp;
+        <span class="dot paid"></span> <strong>Czerwony</strong> – strefa płatna
+      </p>
     </section>
   </main>
 
+  <div id="modal" class="modal hidden">
+    <div class="modal-content">
+      <h2>Zgłoś nowe miejsce</h2>
+      <form id="addParkingForm">
+        <label>Nazwa parkingu / ulica</label>
+        <input type="text" id="newName" required placeholder="np. Parking przy parku" />
+
+        <label>Rodzaj strefy</label>
+        <select id="newType">
+          <option value="free">Darmowy 24h</option>
+          <option value="evening">Darmowy po 18:00 / weekend</option>
+          <option value="paid">Płatny</option>
+        </select>
+
+        <label>Krótki opis</label>
+        <input type="text" id="newInfo" required placeholder="np. Bezpłatny postój bez limitu" />
+
+        <div class="modal-actions">
+          <button type="button" id="closeModalBtn" class="btn-secondary">Anuluj</button>
+          <button type="submit" class="btn-primary">Dodaj do mapy</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
   <footer class="footer">
-    ParkujZaFree • Projekt na laboratoria
+    ParkujZaFree • Jarocin, powiat jarociński
   </footer>
 
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
   <script src="script.js"></script>
 </body>
 </html>
