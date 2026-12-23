@@ -19,8 +19,27 @@ document.addEventListener('DOMContentLoaded', () => {
   const typeMeta = {
     free: { label: 'Darmowy 24h', color: '#10B981' },
     evening: { label: 'Po 18:00', color: '#F59E0B' },
-    paid: { label: 'Płatny', color: '#EF4444' }
+    paid: { label: 'Płatny / 1h free', color: '#EF4444' }
   };
+
+  // Strefy oznaczone na podstawie Twoich zrzutów ekranu
+  const paidZones = [
+    { name: 'Galeria Jarocińska / Wrocławska', lat: 51.9705, lng: 17.4985, radius: 0.0035 },
+    { name: 'Śródmiejska', lat: 51.9725, lng: 17.4995, radius: 0.004 },
+    { name: 'Lidl / PSB Mrówka', lat: 51.9690, lng: 17.4945, radius: 0.0035 },
+    { name: 'Biedronka / Niedźwiedzińskiego', lat: 51.9670, lng: 17.4980, radius: 0.0035 },
+    { name: 'Kilińskiego / Gołębia / Rynek', lat: 51.9730, lng: 17.5005, radius: 0.0035 },
+    { name: 'Wrocławska / OSM Jarocin', lat: 51.9685, lng: 17.4920, radius: 0.004 }
+  ];
+
+  function matchPaidZone(coords) {
+    const [lat, lng] = coords;
+    return paidZones.find(z => {
+      const dLat = lat - z.lat;
+      const dLng = lng - z.lng;
+      return Math.sqrt(dLat * dLat + dLng * dLng) <= z.radius;
+    });
+  }
 
   let parkings = [];
   let currentFilter = 'all';
@@ -93,55 +112,18 @@ document.addEventListener('DOMContentLoaded', () => {
 
           if (!coords) return null;
 
-          const type = p.fee === 'yes' ? 'paid' : 'free';
-          const name = p.name || p['addr:street'] || 'Parking (OSM)';
-          const details = [];
-          if (p.fee === 'yes') details.push('Strefa płatna');
-          else details.push('Darmowy / brak informacji o opłacie');
+          const matchedZone = matchPaidZone(coords);
+          let type = 'free';
+          let feeText = 'Darmowy / brak danych o opłacie';
+
+          if (matchedZone || p.fee === 'yes') {
+            type = 'paid';
+            feeText = 'Płatny lub 1. godzina za darmo (wg zgłoszenia)';
+          } else if (p.fee === 'no') {
+            type = 'free';
+            feeText = 'Darmowy (OSM)';
+          }
+
+          const name = p.name || p['addr:street'] || (matchedZone ? `Parking – ${matchedZone.name}` : 'Parking (OSM)');
+          const details = [feeText];
           if (p.access) details.push(`dostęp: ${p.access}`);
-          if (p.capacity) details.push(`miejsca: ${p.capacity}`);
-
-          return {
-            name,
-            type,
-            coords,
-            info: details.join(' • ')
-          };
-        })
-        .filter(Boolean);
-
-      render();
-    })
-    .catch(() => {
-      cardsContainer.innerHTML = '<p>Nie udało się wczytać pliku parkingi.geojson.</p>';
-    });
-
-  // 3. Filtry
-  document.querySelectorAll('.pill').forEach(pill => {
-    pill.addEventListener('click', () => {
-      document.querySelectorAll('.pill').forEach(p => p.classList.remove('active'));
-      pill.classList.add('active');
-      currentFilter = pill.dataset.filter;
-      render();
-    });
-  });
-
-  // 4. Modal "Zgłoś miejsce"
-  const modal = document.getElementById('modal');
-  document.getElementById('openModalBtn').addEventListener('click', () => modal.classList.remove('hidden'));
-  document.getElementById('closeModalBtn').addEventListener('click', () => modal.classList.add('hidden'));
-
-  document.getElementById('addParkingForm').addEventListener('submit', e => {
-    e.preventDefault();
-    const center = map.getCenter();
-    parkings.unshift({
-      name: document.getElementById('newName').value,
-      type: document.getElementById('newType').value,
-      info: document.getElementById('newInfo').value,
-      coords: [center.lat, center.lng]
-    });
-    e.target.reset();
-    modal.classList.add('hidden');
-    render();
-  });
-});
