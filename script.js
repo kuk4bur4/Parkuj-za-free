@@ -16,46 +16,13 @@ document.addEventListener('DOMContentLoaded', () => {
 
   setTimeout(() => map.invalidateSize(), 200);
 
-  // 2. Dane parkingów (Jarocin i okolice)
-  const parkings = [
-    {
-      name: 'Parking przy Parku Radolińskich',
-      type: 'free',
-      coords: [51.9742, 17.5038],
-      info: 'Darmowy postój 24h blisko parku i pałacu.'
-    },
-    {
-      name: 'Rynek / okolice centrum',
-      type: 'evening',
-      coords: [51.9725, 17.5000],
-      info: 'Darmowy po 18:00 oraz w weekendy.'
-    },
-    {
-      name: 'Parking przy Dworcu PKP Jarocin',
-      type: 'paid',
-      coords: [51.9668, 17.4970],
-      info: 'Strefa płatna w dni robocze 8:00–18:00.'
-    },
-    {
-      name: 'Parking przy Spichlerzu Polskiego Rocka',
-      type: 'free',
-      coords: [51.9708, 17.5055],
-      info: 'Bezpłatny parking przy ul. Hallera.'
-    },
-    {
-      name: 'Parking – ul. Wrocławska / sklepy',
-      type: 'free',
-      coords: [51.9685, 17.4925],
-      info: 'Otwarty, bezpłatny plac postojowy.'
-    }
-  ];
-
   const typeMeta = {
     free: { label: 'Darmowy 24h', color: '#10B981' },
     evening: { label: 'Po 18:00', color: '#F59E0B' },
     paid: { label: 'Płatny', color: '#EF4444' }
   };
 
+  let parkings = [];
   let currentFilter = 'all';
   const markerLayer = L.layerGroup().addTo(map);
   const cardsContainer = document.getElementById('cardsContainer');
@@ -67,12 +34,12 @@ document.addEventListener('DOMContentLoaded', () => {
     const filtered = parkings.filter(p => currentFilter === 'all' || p.type === currentFilter);
 
     filtered.forEach(p => {
-      const meta = typeMeta[p.type];
+      const meta = typeMeta[p.type] || typeMeta.free;
 
       const marker = L.circleMarker(p.coords, {
-        radius: 10,
+        radius: 8,
         color: '#ffffff',
-        weight: 2,
+        weight: 1.5,
         fillColor: meta.color,
         fillOpacity: 0.92
       })
@@ -89,12 +56,65 @@ document.addEventListener('DOMContentLoaded', () => {
         <span class="badge ${p.type}">${meta.label}</span>
       `;
       card.addEventListener('click', () => {
-        map.setView(p.coords, 16);
+        map.setView(p.coords, 17);
         marker.openPopup();
       });
       cardsContainer.appendChild(card);
     });
   }
+
+  // 2. Wczytanie wszystkich parkingów z parkingi.geojson
+  fetch('parkingi.geojson')
+    .then(res => res.json())
+    .then(data => {
+      const features = data.features || [];
+
+      parkings = features
+        .map(f => {
+          const p = f.properties || {};
+          const geom = f.geometry;
+          if (!geom) return null;
+
+          // Obsługa punktów (Point) oraz obrysów parkingów (Polygon / MultiPolygon)
+          let coords = null;
+          if (geom.type === 'Point') {
+            coords = [geom.coordinates[1], geom.coordinates[0]];
+          } else if (geom.type === 'Polygon' && geom.coordinates[0]?.length) {
+            const pts = geom.coordinates[0];
+            const lat = pts.reduce((s, c) => s + c[1], 0) / pts.length;
+            const lng = pts.reduce((s, c) => s + c[0], 0) / pts.length;
+            coords = [lat, lng];
+          } else if (geom.type === 'MultiPolygon' && geom.coordinates[0]?.[0]?.length) {
+            const pts = geom.coordinates[0][0];
+            const lat = pts.reduce((s, c) => s + c[1], 0) / pts.length;
+            const lng = pts.reduce((s, c) => s + c[0], 0) / pts.length;
+            coords = [lat, lng];
+          }
+
+          if (!coords) return null;
+
+          const type = p.fee === 'yes' ? 'paid' : 'free';
+          const name = p.name || p['addr:street'] || 'Parking (OSM)';
+          const details = [];
+          if (p.fee === 'yes') details.push('Strefa płatna');
+          else details.push('Darmowy / brak informacji o opłacie');
+          if (p.access) details.push(`dostęp: ${p.access}`);
+          if (p.capacity) details.push(`miejsca: ${p.capacity}`);
+
+          return {
+            name,
+            type,
+            coords,
+            info: details.join(' • ')
+          };
+        })
+        .filter(Boolean);
+
+      render();
+    })
+    .catch(() => {
+      cardsContainer.innerHTML = '<p>Nie udało się wczytać pliku parkingi.geojson.</p>';
+    });
 
   // 3. Filtry
   document.querySelectorAll('.pill').forEach(pill => {
@@ -124,6 +144,4 @@ document.addEventListener('DOMContentLoaded', () => {
     modal.classList.add('hidden');
     render();
   });
-
-  render();
 });
