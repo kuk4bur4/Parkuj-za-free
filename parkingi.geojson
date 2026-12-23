@@ -1,0 +1,6190 @@
+{
+  "type": "FeatureCollection",
+  "generator": "overpass-turbo",
+  "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+  "timestamp": "2026-12-23T14:05:20Z",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "way/223617132",
+      "properties": {
+        "@id": "way/223617132",
+        "amenity": "parking",
+        "parking": "surface",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5071666,
+          51.9694308
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/223617134",
+      "properties": {
+        "@id": "way/223617134",
+        "amenity": "parking",
+        "parking": "surface",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5073582,
+          51.9650702
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/236469238",
+      "properties": {
+        "@id": "way/236469238",
+        "access": "customers",
+        "amenity": "parking",
+        "fee": "no",
+        "parking": "surface",
+        "source": "zVID & Bing",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5094311,
+          51.9568137
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/256738600",
+      "properties": {
+        "@id": "way/256738600",
+        "amenity": "parking",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5118141,
+          51.9543882
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/256738602",
+      "properties": {
+        "@id": "way/256738602",
+        "amenity": "parking",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5029449,
+          51.9577179
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/256738604",
+      "properties": {
+        "@id": "way/256738604",
+        "amenity": "parking",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5041518,
+          51.9565018
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/256738608",
+      "properties": {
+        "@id": "way/256738608",
+        "amenity": "parking",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5040026,
+          51.9607544
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/256738609",
+      "properties": {
+        "@id": "way/256738609",
+        "amenity": "parking",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5044281,
+          51.9574406
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/256738610",
+      "properties": {
+        "@id": "way/256738610",
+        "amenity": "parking",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5040022,
+          51.9614963
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/256738612",
+      "properties": {
+        "@id": "way/256738612",
+        "amenity": "parking",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5031127,
+          51.9568417
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/256738613",
+      "properties": {
+        "@id": "way/256738613",
+        "amenity": "parking",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5035653,
+          51.9617119
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/256738618",
+      "properties": {
+        "@id": "way/256738618",
+        "amenity": "parking",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.50369,
+          51.9611204
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/256750509",
+      "properties": {
+        "@id": "way/256750509",
+        "amenity": "parking",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5056779,
+          51.9622993
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/256750510",
+      "properties": {
+        "@id": "way/256750510",
+        "amenity": "parking",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.506834,
+          51.9612441
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/256750511",
+      "properties": {
+        "@id": "way/256750511",
+        "amenity": "parking",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5049413,
+          51.9603894
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/256750512",
+      "properties": {
+        "@id": "way/256750512",
+        "amenity": "parking",
+        "parking": "surface",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5054199,
+          51.9584876
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/256750513",
+      "properties": {
+        "@id": "way/256750513",
+        "amenity": "parking",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5096693,
+          51.958944
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/256750514",
+      "properties": {
+        "@id": "way/256750514",
+        "amenity": "parking",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5055152,
+          51.9618249
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/256750515",
+      "properties": {
+        "@id": "way/256750515",
+        "amenity": "parking",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5054201,
+          51.962525
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/256750516",
+      "properties": {
+        "@id": "way/256750516",
+        "amenity": "parking",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5081393,
+          51.9575839
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/256750517",
+      "properties": {
+        "@id": "way/256750517",
+        "amenity": "parking",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5053142,
+          51.9619773
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/256750519",
+      "properties": {
+        "@id": "way/256750519",
+        "amenity": "parking",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5040377,
+          51.963673
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/256750520",
+      "properties": {
+        "@id": "way/256750520",
+        "amenity": "parking",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5057013,
+          51.962399
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/256750521",
+      "properties": {
+        "@id": "way/256750521",
+        "amenity": "parking",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5064039,
+          51.9615713
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/256750522",
+      "properties": {
+        "@id": "way/256750522",
+        "amenity": "parking",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5044818,
+          51.9581187
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/256750523",
+      "properties": {
+        "@id": "way/256750523",
+        "amenity": "parking",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5090627,
+          51.9574769
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/256750524",
+      "properties": {
+        "@id": "way/256750524",
+        "amenity": "parking",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.510357,
+          51.9580378
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/256750525",
+      "properties": {
+        "@id": "way/256750525",
+        "amenity": "parking",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5052529,
+          51.9625515
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/256750526",
+      "properties": {
+        "@id": "way/256750526",
+        "amenity": "parking",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5056398,
+          51.9589002
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/256750527",
+      "properties": {
+        "@id": "way/256750527",
+        "amenity": "parking",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5051817,
+          51.9589967
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/256750528",
+      "properties": {
+        "@id": "way/256750528",
+        "amenity": "parking",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5042514,
+          51.9594704
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/256750529",
+      "properties": {
+        "@id": "way/256750529",
+        "amenity": "parking",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5058379,
+          51.9619349
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/256750530",
+      "properties": {
+        "@id": "way/256750530",
+        "amenity": "parking",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.504849,
+          51.9633047
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/256750531",
+      "properties": {
+        "@id": "way/256750531",
+        "amenity": "parking",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5100514,
+          51.9573634
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/256750533",
+      "properties": {
+        "@id": "way/256750533",
+        "amenity": "parking",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5056005,
+          51.9617496
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/256750534",
+      "properties": {
+        "@id": "way/256750534",
+        "amenity": "parking",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.509548,
+          51.9583648
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/256750535",
+      "properties": {
+        "@id": "way/256750535",
+        "amenity": "parking",
+        "parking": "surface",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5049017,
+          51.9604845
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/259387863",
+      "properties": {
+        "@id": "way/259387863",
+        "amenity": "parking",
+        "fee": "yes",
+        "hgv": "designated",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.4883349,
+          51.9820267
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/272024527",
+      "properties": {
+        "@id": "way/272024527",
+        "access": "private",
+        "amenity": "parking",
+        "capacity": "15-17",
+        "name": "Parking dla pracowników KP PSP w Jarocinie",
+        "parking": "surface",
+        "supervised": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.4867,
+          51.9577038
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/272131629",
+      "properties": {
+        "@id": "way/272131629",
+        "access": "customers",
+        "addr:city": "Jarocin",
+        "addr:city:simc": "0936776",
+        "addr:housenumber": "17",
+        "addr:postcode": "63-200",
+        "addr:street": "Wiślana",
+        "amenity": "parking",
+        "capacity": "30",
+        "parking": "surface",
+        "source:addr": "EMUiA@iMPA (jarocin.e-mapa.net)",
+        "supervised": "no",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.4870096,
+          51.9568532
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/272159349",
+      "properties": {
+        "@id": "way/272159349",
+        "access": "private",
+        "addr:city": "Jarocin",
+        "addr:city:simc": "0936776",
+        "addr:postcode": "63-200",
+        "addr:street": "Aleja Niepodległości",
+        "amenity": "parking",
+        "capacity": "35 - 40",
+        "name": "Parking WWSHE w Jarocinie",
+        "parking": "surface",
+        "source:addr": "EMUiA@iMPA (jarocin.e-mapa.net)",
+        "supervised": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.4850552,
+          51.9697288
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/272214757",
+      "properties": {
+        "@id": "way/272214757",
+        "amenity": "parking",
+        "parking": "surface",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.4984685,
+          51.9733669
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/272228018",
+      "properties": {
+        "@id": "way/272228018",
+        "amenity": "parking",
+        "name": "Parking WWSHE w Jarocinie",
+        "parking": "surface",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.4836055,
+          51.9696662
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/272230277",
+      "properties": {
+        "@id": "way/272230277",
+        "amenity": "parking",
+        "parking": "surface",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.4868921,
+          51.9579645
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/274157963",
+      "properties": {
+        "@id": "way/274157963",
+        "amenity": "parking",
+        "parking": "surface",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5004745,
+          51.9726465
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/274162972",
+      "properties": {
+        "@id": "way/274162972",
+        "amenity": "parking",
+        "parking": "surface",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5000932,
+          51.9728561
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/274408469",
+      "properties": {
+        "@id": "way/274408469",
+        "amenity": "parking",
+        "parking": "surface",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.4994249,
+          51.9715312
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/274472449",
+      "properties": {
+        "@id": "way/274472449",
+        "amenity": "parking",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.4856167,
+          51.9699981
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/274475073",
+      "properties": {
+        "@id": "way/274475073",
+        "amenity": "parking",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.4870489,
+          51.9706946
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/274475074",
+      "properties": {
+        "@id": "way/274475074",
+        "amenity": "parking",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5046323,
+          51.9685899
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/274475075",
+      "properties": {
+        "@id": "way/274475075",
+        "amenity": "parking",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5048961,
+          51.9688379
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/274781245",
+      "properties": {
+        "@id": "way/274781245",
+        "amenity": "parking",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.498421,
+          51.9701306
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/274787858",
+      "properties": {
+        "@id": "way/274787858",
+        "amenity": "parking",
+        "parking": "surface",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5001593,
+          51.9708095
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/274787859",
+      "properties": {
+        "@id": "way/274787859",
+        "amenity": "parking",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5004513,
+          51.971146
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/274787876",
+      "properties": {
+        "@id": "way/274787876",
+        "amenity": "parking",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5021935,
+          51.9705872
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/274787886",
+      "properties": {
+        "@id": "way/274787886",
+        "amenity": "parking",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5019939,
+          51.969971
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/274802048",
+      "properties": {
+        "@id": "way/274802048",
+        "amenity": "parking",
+        "parking": "surface",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5051421,
+          51.9698527
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/285491895",
+      "properties": {
+        "@id": "way/285491895",
+        "access": "yes",
+        "amenity": "parking",
+        "fee": "no",
+        "lit": "yes",
+        "opening_hours": "24/7",
+        "parking": "surface",
+        "supervised": "no",
+        "surface": "paving_stones",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.3084604,
+          50.5692397
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/289442792",
+      "properties": {
+        "@id": "way/289442792",
+        "amenity": "parking",
+        "parking": "surface",
+        "supervised": "no",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5010458,
+          51.9728943
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/289505840",
+      "properties": {
+        "@id": "way/289505840",
+        "amenity": "parking",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5068016,
+          51.9761451
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/289505843",
+      "properties": {
+        "@id": "way/289505843",
+        "amenity": "parking",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5052084,
+          51.9742445
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/293068540",
+      "properties": {
+        "@id": "way/293068540",
+        "access": "private",
+        "amenity": "parking",
+        "capacity": "20",
+        "parking": "surface",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5129514,
+          51.9675991
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/294607266",
+      "properties": {
+        "@id": "way/294607266",
+        "amenity": "parking",
+        "capacity": "4",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.488393,
+          51.9811724
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/294607268",
+      "properties": {
+        "@id": "way/294607268",
+        "amenity": "parking",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5018553,
+          51.9572478
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/294607269",
+      "properties": {
+        "@id": "way/294607269",
+        "amenity": "parking",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5064267,
+          51.9683634
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/313321684",
+      "properties": {
+        "@id": "way/313321684",
+        "amenity": "parking",
+        "parking": "surface",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5049997,
+          51.9724172
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/314703043",
+      "properties": {
+        "@id": "way/314703043",
+        "access": "private",
+        "amenity": "parking",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.504301,
+          51.9700729
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/314746088",
+      "properties": {
+        "@id": "way/314746088",
+        "access": "customers",
+        "amenity": "parking",
+        "parking": "surface",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5031124,
+          51.9706321
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/314835780",
+      "properties": {
+        "@id": "way/314835780",
+        "amenity": "parking",
+        "parking": "surface",
+        "surface": "paving_stones",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5098671,
+          51.97802
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/314835781",
+      "properties": {
+        "@id": "way/314835781",
+        "amenity": "parking",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5095992,
+          51.9778462
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/314835782",
+      "properties": {
+        "@id": "way/314835782",
+        "amenity": "parking",
+        "parking": "surface",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.508406,
+          51.9780057
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/314841114",
+      "properties": {
+        "@id": "way/314841114",
+        "amenity": "parking",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5116565,
+          51.9763027
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/331077033",
+      "properties": {
+        "@id": "way/331077033",
+        "amenity": "parking",
+        "capacity": "30",
+        "parking": "surface",
+        "supervised": "no",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.4998062,
+          51.9735324
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/332390952",
+      "properties": {
+        "@id": "way/332390952",
+        "amenity": "parking",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5141713,
+          51.9599116
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/332390953",
+      "properties": {
+        "@id": "way/332390953",
+        "amenity": "parking",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5142523,
+          51.9600154
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/332390954",
+      "properties": {
+        "@id": "way/332390954",
+        "amenity": "parking",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5140272,
+          51.9601625
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/332390955",
+      "properties": {
+        "@id": "way/332390955",
+        "amenity": "parking",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5143,
+          51.9601519
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/332481194",
+      "properties": {
+        "@id": "way/332481194",
+        "amenity": "parking",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5075898,
+          51.9632479
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/341144688",
+      "properties": {
+        "@id": "way/341144688",
+        "amenity": "parking",
+        "surface": "asphalt",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5018416,
+          51.9775302
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/348402481",
+      "properties": {
+        "@id": "way/348402481",
+        "amenity": "parking",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5006253,
+          51.9638615
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/382366550",
+      "properties": {
+        "@id": "way/382366550",
+        "amenity": "parking",
+        "parking": "surface",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.4994548,
+          51.9672254
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/387843889",
+      "properties": {
+        "@id": "way/387843889",
+        "amenity": "parking",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.4890816,
+          51.9669869
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/441814724",
+      "properties": {
+        "@id": "way/441814724",
+        "amenity": "parking",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5078562,
+          51.9755897
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/514486875",
+      "properties": {
+        "@id": "way/514486875",
+        "amenity": "parking",
+        "fee": "no",
+        "parking": "surface",
+        "surface": "paving_stones",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.2788835,
+          50.6054046
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/518341997",
+      "properties": {
+        "@id": "way/518341997",
+        "amenity": "parking",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.3100325,
+          50.5680388
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/520888769",
+      "properties": {
+        "@id": "way/520888769",
+        "access": "customers",
+        "addr:city": "Jarocin",
+        "addr:city:simc": "0936776",
+        "addr:housenumber": "18",
+        "addr:postcode": "63-200",
+        "addr:street": "Powstańców Wielkopolskich",
+        "amenity": "parking",
+        "fee": "no",
+        "parking": "surface",
+        "source:addr": "EMUiA@iMPA (jarocin.e-mapa.net)",
+        "surface": "paving_stones",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5113878,
+          51.9563739
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/534876621",
+      "properties": {
+        "@id": "way/534876621",
+        "amenity": "parking",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.4890916,
+          51.9577927
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/559780139",
+      "properties": {
+        "@id": "way/559780139",
+        "amenity": "parking",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.3139813,
+          50.5768985
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/559780140",
+      "properties": {
+        "@id": "way/559780140",
+        "amenity": "parking",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.3144774,
+          50.5772164
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/559780141",
+      "properties": {
+        "@id": "way/559780141",
+        "amenity": "parking",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.314216,
+          50.5771814
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/637999690",
+      "properties": {
+        "@id": "way/637999690",
+        "amenity": "parking",
+        "parking": "surface",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.4982266,
+          51.9668572
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/768309534",
+      "properties": {
+        "@id": "way/768309534",
+        "amenity": "parking",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.4867435,
+          51.9500896
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/833633391",
+      "properties": {
+        "@id": "way/833633391",
+        "amenity": "parking",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5044509,
+          51.9675589
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/847736139",
+      "properties": {
+        "@id": "way/847736139",
+        "amenity": "parking",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5130513,
+          51.954391
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/847736141",
+      "properties": {
+        "@id": "way/847736141",
+        "amenity": "parking",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.512355,
+          51.9538624
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/847736142",
+      "properties": {
+        "@id": "way/847736142",
+        "amenity": "parking",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5126805,
+          51.9539659
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/847736143",
+      "properties": {
+        "@id": "way/847736143",
+        "amenity": "parking",
+        "parking": "surface",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5104208,
+          51.9547061
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/847736144",
+      "properties": {
+        "@id": "way/847736144",
+        "amenity": "parking",
+        "parking": "surface",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5106869,
+          51.955141
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/848191035",
+      "properties": {
+        "@id": "way/848191035",
+        "amenity": "parking",
+        "parking": "surface",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5003595,
+          51.9643342
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/857298639",
+      "properties": {
+        "@id": "way/857298639",
+        "access": "customers",
+        "amenity": "parking",
+        "fee": "no",
+        "parking": "surface",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5127664,
+          51.9625324
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/928922984",
+      "properties": {
+        "@id": "way/928922984",
+        "amenity": "parking",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.3096419,
+          50.5737303
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/929763722",
+      "properties": {
+        "@id": "way/929763722",
+        "amenity": "parking",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.3117717,
+          50.575227
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/931408551",
+      "properties": {
+        "@id": "way/931408551",
+        "amenity": "parking",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.3112933,
+          50.5679026
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/931408552",
+      "properties": {
+        "@id": "way/931408552",
+        "amenity": "parking",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.3113793,
+          50.5678411
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/931408557",
+      "properties": {
+        "@id": "way/931408557",
+        "amenity": "parking",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.3100633,
+          50.5684055
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/949304687",
+      "properties": {
+        "@id": "way/949304687",
+        "access": "customers",
+        "amenity": "parking",
+        "fee": "no",
+        "parking": "surface",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5170132,
+          51.9557303
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/977496824",
+      "properties": {
+        "@id": "way/977496824",
+        "amenity": "parking",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.4876712,
+          51.9726971
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/977496825",
+      "properties": {
+        "@id": "way/977496825",
+        "amenity": "parking",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.4887571,
+          51.9727385
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/977496826",
+      "properties": {
+        "@id": "way/977496826",
+        "amenity": "parking",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.4890567,
+          51.9726482
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/977496827",
+      "properties": {
+        "@id": "way/977496827",
+        "amenity": "parking",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.4878028,
+          51.9726011
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/977496829",
+      "properties": {
+        "@id": "way/977496829",
+        "amenity": "parking",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.4870603,
+          51.9714733
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/977496830",
+      "properties": {
+        "@id": "way/977496830",
+        "amenity": "parking",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.4868109,
+          51.9722694
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/977739204",
+      "properties": {
+        "@id": "way/977739204",
+        "amenity": "parking",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5052713,
+          51.9561412
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/977739385",
+      "properties": {
+        "@id": "way/977739385",
+        "amenity": "parking",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5057471,
+          51.9647858
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/977739386",
+      "properties": {
+        "@id": "way/977739386",
+        "amenity": "parking",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5047908,
+          51.9647911
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/981113670",
+      "properties": {
+        "@id": "way/981113670",
+        "amenity": "parking",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.4858646,
+          51.9418378
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/981113671",
+      "properties": {
+        "@id": "way/981113671",
+        "amenity": "parking",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.4824562,
+          51.9428614
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/995181891",
+      "properties": {
+        "@id": "way/995181891",
+        "access": "customers",
+        "amenity": "parking",
+        "capacity:disabled": "2",
+        "fee": "no",
+        "operator": "Stokrotka",
+        "parking": "surface",
+        "smoothness": "excellent",
+        "surface": "paving_stones",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.3067652,
+          50.5699951
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/995182490",
+      "properties": {
+        "@id": "way/995182490",
+        "amenity": "parking",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.3241981,
+          50.5632599
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/995182930",
+      "properties": {
+        "@id": "way/995182930",
+        "amenity": "parking",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.3147617,
+          50.5655016
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/995188850",
+      "properties": {
+        "@id": "way/995188850",
+        "amenity": "parking",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.3161629,
+          50.5671081
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1017143223",
+      "properties": {
+        "@id": "way/1017143223",
+        "amenity": "parking",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.4900809,
+          51.9797348
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1017143226",
+      "properties": {
+        "@id": "way/1017143226",
+        "amenity": "parking",
+        "parking": "surface",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.4893799,
+          51.979449
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1135879906",
+      "properties": {
+        "@id": "way/1135879906",
+        "amenity": "parking",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5180657,
+          51.9781163
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1135879924",
+      "properties": {
+        "@id": "way/1135879924",
+        "amenity": "parking",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.4869679,
+          51.9728603
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1193138475",
+      "properties": {
+        "@id": "way/1193138475",
+        "amenity": "parking",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5042013,
+          51.9691087
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1193138476",
+      "properties": {
+        "@id": "way/1193138476",
+        "amenity": "parking",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.504151,
+          51.9694279
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1193138478",
+      "properties": {
+        "@id": "way/1193138478",
+        "amenity": "parking",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5043024,
+          51.9693769
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1193138479",
+      "properties": {
+        "@id": "way/1193138479",
+        "amenity": "parking",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5040867,
+          51.9691021
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1225214884",
+      "properties": {
+        "@id": "way/1225214884",
+        "amenity": "parking",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5095786,
+          51.9777364
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1225214889",
+      "properties": {
+        "@id": "way/1225214889",
+        "amenity": "parking",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5080807,
+          51.9776863
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1225214890",
+      "properties": {
+        "@id": "way/1225214890",
+        "amenity": "parking",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5078739,
+          51.9775237
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1225214891",
+      "properties": {
+        "@id": "way/1225214891",
+        "amenity": "parking",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5076971,
+          51.9773464
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1225214892",
+      "properties": {
+        "@id": "way/1225214892",
+        "amenity": "parking",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5077713,
+          51.9774285
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1225281576",
+      "properties": {
+        "@id": "way/1225281576",
+        "amenity": "parking",
+        "parking": "surface",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.507288,
+          51.9784099
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1225281577",
+      "properties": {
+        "@id": "way/1225281577",
+        "amenity": "parking",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5076484,
+          51.9782155
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1225281578",
+      "properties": {
+        "@id": "way/1225281578",
+        "amenity": "parking",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5085026,
+          51.9749705
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1225281579",
+      "properties": {
+        "@id": "way/1225281579",
+        "amenity": "parking",
+        "parking": "lane",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5069824,
+          51.9753487
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1225281580",
+      "properties": {
+        "@id": "way/1225281580",
+        "amenity": "parking",
+        "parking": "lane",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5066286,
+          51.9756347
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1225281581",
+      "properties": {
+        "@id": "way/1225281581",
+        "amenity": "parking",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5089611,
+          51.9768091
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1225281583",
+      "properties": {
+        "@id": "way/1225281583",
+        "amenity": "parking",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5100705,
+          51.9774357
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1225281584",
+      "properties": {
+        "@id": "way/1225281584",
+        "amenity": "parking",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5113908,
+          51.9766867
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1225281585",
+      "properties": {
+        "@id": "way/1225281585",
+        "amenity": "parking",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.510814,
+          51.9769986
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1225281586",
+      "properties": {
+        "@id": "way/1225281586",
+        "amenity": "parking",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5108524,
+          51.9770994
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1225281587",
+      "properties": {
+        "@id": "way/1225281587",
+        "amenity": "parking",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5101205,
+          51.9775282
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1225281588",
+      "properties": {
+        "@id": "way/1225281588",
+        "amenity": "parking",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5100654,
+          51.9763414
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1225281589",
+      "properties": {
+        "@id": "way/1225281589",
+        "amenity": "parking",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5098469,
+          51.9763228
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1295642937",
+      "properties": {
+        "@id": "way/1295642937",
+        "amenity": "parking",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5084174,
+          51.9782194
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1295642938",
+      "properties": {
+        "@id": "way/1295642938",
+        "amenity": "parking",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5086721,
+          51.978397
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1302364884",
+      "properties": {
+        "@id": "way/1302364884",
+        "access": "yes",
+        "amenity": "parking",
+        "capacity:disabled": "0",
+        "description": "parking niedaleko dworca PKP",
+        "fee": "no",
+        "park_ride": "yes",
+        "parking": "surface",
+        "surface": "sett",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.4952566,
+          51.9708308
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1302364889",
+      "properties": {
+        "@id": "way/1302364889",
+        "access": "permissive",
+        "amenity": "parking",
+        "capacity:disabled": "0",
+        "description": "parking z finansowany z uni europejskiej szkony",
+        "fee": "no",
+        "parking": "surface",
+        "surface": "paving_stones",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5147139,
+          51.9631387
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1302365763",
+      "properties": {
+        "@id": "way/1302365763",
+        "access": "private",
+        "amenity": "parking",
+        "description": "parkin dla nauczycieli i uczniów zsp1 w jarocinie",
+        "surface": "paved",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5139139,
+          51.9624224
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1302365764",
+      "properties": {
+        "@id": "way/1302365764",
+        "access": "private",
+        "amenity": "parking",
+        "capacity": "7",
+        "description": "parking dla nauczycieli i uczniów zsp1 w jarocinie",
+        "fee": "no",
+        "parking": "surface",
+        "surface": "paved",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5149197,
+          51.9624539
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1302365765",
+      "properties": {
+        "@id": "way/1302365765",
+        "access": "private",
+        "amenity": "parking",
+        "capacity": "15",
+        "capacity:disabled": "0",
+        "description": "parkin dla nauczycieli i uczniów zsp1 w jarocinie",
+        "fee": "no",
+        "operator": "ZSP 1 w Jarocinie",
+        "parking": "surface",
+        "surface": "paved",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5146855,
+          51.9628074
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1324242141",
+      "properties": {
+        "@id": "way/1324242141",
+        "access": "customers",
+        "amenity": "parking",
+        "capacity": "21",
+        "capacity:disabled": "1",
+        "fee": "no",
+        "lit": "yes",
+        "parking": "surface",
+        "surface": "paving_stones",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.4930441,
+          51.9573235
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1339445215",
+      "properties": {
+        "@id": "way/1339445215",
+        "amenity": "parking",
+        "capacity": "17",
+        "orientation": "diagonal",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5009034,
+          51.977147
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1340045565",
+      "properties": {
+        "@id": "way/1340045565",
+        "amenity": "parking",
+        "orientation": "parallel",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.4929674,
+          51.9725179
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1340045566",
+      "properties": {
+        "@id": "way/1340045566",
+        "amenity": "parking",
+        "orientation": "parallel",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.4920877,
+          51.9734119
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1340045567",
+      "properties": {
+        "@id": "way/1340045567",
+        "amenity": "parking",
+        "orientation": "parallel",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.4912469,
+          51.9742256
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1340045568",
+      "properties": {
+        "@id": "way/1340045568",
+        "amenity": "parking",
+        "orientation": "parallel",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.490459,
+          51.9743405
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1340045569",
+      "properties": {
+        "@id": "way/1340045569",
+        "amenity": "parking",
+        "orientation": "parallel",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.488728,
+          51.9746949
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1340045570",
+      "properties": {
+        "@id": "way/1340045570",
+        "amenity": "parking",
+        "orientation": "parallel",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.4881867,
+          51.9741801
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1340045571",
+      "properties": {
+        "@id": "way/1340045571",
+        "amenity": "parking",
+        "orientation": "parallel",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.4892329,
+          51.9736269
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1340045572",
+      "properties": {
+        "@id": "way/1340045572",
+        "amenity": "parking",
+        "orientation": "parallel",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.4905549,
+          51.972915
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1340045646",
+      "properties": {
+        "@id": "way/1340045646",
+        "amenity": "parking",
+        "orientation": "parallel",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.4914988,
+          51.9718681
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1340045647",
+      "properties": {
+        "@id": "way/1340045647",
+        "amenity": "parking",
+        "orientation": "parallel",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.4913164,
+          51.9722206
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1340045648",
+      "properties": {
+        "@id": "way/1340045648",
+        "amenity": "parking",
+        "orientation": "parallel",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.4912379,
+          51.972383
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1359295128",
+      "properties": {
+        "@id": "way/1359295128",
+        "access": "yes",
+        "amenity": "parking",
+        "capacity": "8",
+        "capacity:disabled": "1",
+        "fee": "no",
+        "lit": "no",
+        "orientation": "perpendicular",
+        "parking": "street_side",
+        "surface": "paving_stones",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.491254,
+          51.9580976
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1359295129",
+      "properties": {
+        "@id": "way/1359295129",
+        "access": "yes",
+        "amenity": "parking",
+        "capacity": "5",
+        "capacity:disabled": "1",
+        "fee": "no",
+        "lit": "no",
+        "orientation": "perpendicular",
+        "parking": "street_side",
+        "surface": "paving_stones",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.4909531,
+          51.9580966
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1359295162",
+      "properties": {
+        "@id": "way/1359295162",
+        "access": "yes",
+        "amenity": "parking",
+        "capacity": "19",
+        "capacity:disabled": "0",
+        "fee": "no",
+        "lit": "no",
+        "orientation": "perpendicular",
+        "parking": "street_side",
+        "surface": "paving_stones",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.491142,
+          51.9580045
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1359583272",
+      "properties": {
+        "@id": "way/1359583272",
+        "access": "yes",
+        "amenity": "parking",
+        "capacity": "4",
+        "capacity:disabled": "0",
+        "fee": "no",
+        "lit": "yes",
+        "orientation": "perpendicular",
+        "parking": "street_side",
+        "surface": "paving_stones",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5195187,
+          51.9548267
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1359583273",
+      "properties": {
+        "@id": "way/1359583273",
+        "access": "yes",
+        "amenity": "parking",
+        "capacity": "2",
+        "capacity:disabled": "1",
+        "capacity:parent": "1",
+        "fee": "no",
+        "lit": "yes",
+        "orientation": "perpendicular",
+        "parking": "street_side",
+        "surface": "paving_stones",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.51967,
+          51.9550573
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1359583274",
+      "properties": {
+        "@id": "way/1359583274",
+        "access": "yes",
+        "amenity": "parking",
+        "capacity": "4",
+        "capacity:disabled": "0",
+        "fee": "no",
+        "lit": "yes",
+        "orientation": "perpendicular",
+        "parking": "street_side",
+        "surface": "paving_stones",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5195806,
+          51.9551386
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1359583275",
+      "properties": {
+        "@id": "way/1359583275",
+        "access": "yes",
+        "amenity": "parking",
+        "capacity": "2",
+        "capacity:disabled": "0",
+        "fee": "no",
+        "lit": "yes",
+        "orientation": "diagonal",
+        "parking": "street_side",
+        "surface": "paving_stones",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5198527,
+          51.9549689
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1359583276",
+      "properties": {
+        "@id": "way/1359583276",
+        "access": "yes",
+        "amenity": "parking",
+        "capacity": "9",
+        "capacity:disabled": "0",
+        "fee": "no",
+        "lit": "yes",
+        "orientation": "diagonal",
+        "parking": "street_side",
+        "surface": "paving_stones",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5197301,
+          51.9551652
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1368905915",
+      "properties": {
+        "@id": "way/1368905915",
+        "amenity": "parking",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.4997629,
+          51.947613
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1368905924",
+      "properties": {
+        "@id": "way/1368905924",
+        "amenity": "parking",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.4983419,
+          51.9478265
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1368905931",
+      "properties": {
+        "@id": "way/1368905931",
+        "amenity": "parking",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.4982794,
+          51.9475226
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1385194788",
+      "properties": {
+        "@id": "way/1385194788",
+        "access": "private",
+        "amenity": "parking",
+        "capacity": "4",
+        "capacity:disabled": "0",
+        "fee": "no",
+        "parking": "surface",
+        "surface": "paving_stones",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.4890064,
+          51.9641491
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1385321718",
+      "properties": {
+        "@id": "way/1385321718",
+        "amenity": "parking",
+        "parking": "surface",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.531788,
+          51.9825381
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1387821710",
+      "properties": {
+        "@id": "way/1387821710",
+        "amenity": "parking",
+        "fee": "no",
+        "operator": "Dino",
+        "operator:type": "private",
+        "operator:wikidata": "Q11694239",
+        "operator:wikipedia": "pl:Dino Polska",
+        "parking": "surface",
+        "surface": "paving_stones",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.3051142,
+          50.5704038
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1393643181",
+      "properties": {
+        "@id": "way/1393643181",
+        "amenity": "parking",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.4887983,
+          51.9803738
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1501075447",
+      "properties": {
+        "@id": "way/1501075447",
+        "amenity": "parking",
+        "parking": "surface",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5080806,
+          51.9694808
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1516391232",
+      "properties": {
+        "@id": "way/1516391232",
+        "amenity": "parking",
+        "capacity": "7",
+        "capacity:disabled": "0",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.505916,
+          51.9618565
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1516391254",
+      "properties": {
+        "@id": "way/1516391254",
+        "amenity": "parking",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5062799,
+          51.9600447
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1516391255",
+      "properties": {
+        "@id": "way/1516391255",
+        "amenity": "parking",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.50649,
+          51.9598855
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1516391256",
+      "properties": {
+        "@id": "way/1516391256",
+        "amenity": "parking",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5064079,
+          51.9600548
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1516391257",
+      "properties": {
+        "@id": "way/1516391257",
+        "amenity": "parking",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.506377,
+          51.9602083
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1516391258",
+      "properties": {
+        "@id": "way/1516391258",
+        "amenity": "parking",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5066029,
+          51.9597294
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1516391259",
+      "properties": {
+        "@id": "way/1516391259",
+        "amenity": "parking",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.506462,
+          51.9596738
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1516391260",
+      "properties": {
+        "@id": "way/1516391260",
+        "amenity": "parking",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5068867,
+          51.9603808
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1516391261",
+      "properties": {
+        "@id": "way/1516391261",
+        "amenity": "parking",
+        "operator": "Przychodnia zdrowia ESKULAP",
+        "operator:type": "private",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5084024,
+          51.9612715
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1531863131",
+      "properties": {
+        "@id": "way/1531863131",
+        "amenity": "parking",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5037513,
+          51.963869
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1531863132",
+      "properties": {
+        "@id": "way/1531863132",
+        "amenity": "parking",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5088354,
+          51.9691464
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1534144379",
+      "properties": {
+        "@id": "way/1534144379",
+        "access": "yes",
+        "amenity": "parking",
+        "capacity:disabled": "1",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5072445,
+          51.958864
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1534144380",
+      "properties": {
+        "@id": "way/1534144380",
+        "amenity": "parking",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5076703,
+          51.9587226
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1534144381",
+      "properties": {
+        "@id": "way/1534144381",
+        "amenity": "parking",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5071115,
+          51.959091
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1534144382",
+      "properties": {
+        "@id": "way/1534144382",
+        "amenity": "parking",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5069462,
+          51.959293
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1534144383",
+      "properties": {
+        "@id": "way/1534144383",
+        "amenity": "parking",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5068667,
+          51.9591702
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1534144384",
+      "properties": {
+        "@id": "way/1534144384",
+        "amenity": "parking",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5068116,
+          51.9594589
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1534144385",
+      "properties": {
+        "@id": "way/1534144385",
+        "amenity": "parking",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5066735,
+          51.9594121
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1534144386",
+      "properties": {
+        "@id": "way/1534144386",
+        "amenity": "parking",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5077688,
+          51.9596493
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1534144387",
+      "properties": {
+        "@id": "way/1534144387",
+        "amenity": "parking",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5068556,
+          51.9596883
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1534144388",
+      "properties": {
+        "@id": "way/1534144388",
+        "amenity": "parking",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5087535,
+          51.9585523
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1534144389",
+      "properties": {
+        "@id": "way/1534144389",
+        "amenity": "parking",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5092106,
+          51.9582171
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1534269790",
+      "properties": {
+        "@id": "way/1534269790",
+        "amenity": "parking",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5101496,
+          51.9560931
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1534269799",
+      "properties": {
+        "@id": "way/1534269799",
+        "amenity": "parking",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5053439,
+          51.9575152
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1534269800",
+      "properties": {
+        "@id": "way/1534269800",
+        "amenity": "parking",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5056363,
+          51.9569931
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1534269801",
+      "properties": {
+        "@id": "way/1534269801",
+        "amenity": "parking",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.505486,
+          51.9569094
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1534269824",
+      "properties": {
+        "@id": "way/1534269824",
+        "amenity": "parking",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5048741,
+          51.9565552
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1534269825",
+      "properties": {
+        "@id": "way/1534269825",
+        "amenity": "parking",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5050491,
+          51.9565954
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1534738986",
+      "properties": {
+        "@id": "way/1534738986",
+        "amenity": "parking",
+        "fee": "no",
+        "parking": "surface",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.4947578,
+          51.9700179
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1534738987",
+      "properties": {
+        "@id": "way/1534738987",
+        "access": "yes",
+        "amenity": "parking",
+        "fee": "no",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.4946042,
+          51.9709512
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1534738989",
+      "properties": {
+        "@id": "way/1534738989",
+        "amenity": "parking",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.4953556,
+          51.9700523
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1534738990",
+      "properties": {
+        "@id": "way/1534738990",
+        "amenity": "parking",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.4955138,
+          51.9700629
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1534738993",
+      "properties": {
+        "@id": "way/1534738993",
+        "amenity": "parking",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.4955167,
+          51.9709227
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1534738994",
+      "properties": {
+        "@id": "way/1534738994",
+        "amenity": "parking",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.4957597,
+          51.9720858
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1534738996",
+      "properties": {
+        "@id": "way/1534738996",
+        "amenity": "parking",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.4954679,
+          51.9717561
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1534738997",
+      "properties": {
+        "@id": "way/1534738997",
+        "amenity": "parking",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.4952568,
+          51.9719976
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1534738998",
+      "properties": {
+        "@id": "way/1534738998",
+        "amenity": "parking",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.4959233,
+          51.9722291
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1535080786",
+      "properties": {
+        "@id": "way/1535080786",
+        "amenity": "parking",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.4960466,
+          51.9699634
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1535080787",
+      "properties": {
+        "@id": "way/1535080787",
+        "amenity": "parking",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.4971537,
+          51.9699876
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1535080788",
+      "properties": {
+        "@id": "way/1535080788",
+        "amenity": "parking",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.4986201,
+          51.9700287
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1535080797",
+      "properties": {
+        "@id": "way/1535080797",
+        "amenity": "parking",
+        "capacity:disabled": "2",
+        "fee": "yes",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.498885,
+          51.9722235
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1535179544",
+      "properties": {
+        "@id": "way/1535179544",
+        "amenity": "parking",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5003325,
+          51.9666309
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1536027519",
+      "properties": {
+        "@id": "way/1536027519",
+        "amenity": "parking",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.506927,
+          51.9707017
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1536027564",
+      "properties": {
+        "@id": "way/1536027564",
+        "amenity": "parking",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.4996379,
+          51.9748619
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1536027567",
+      "properties": {
+        "@id": "way/1536027567",
+        "amenity": "parking",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.4997985,
+          51.9756219
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1536027568",
+      "properties": {
+        "@id": "way/1536027568",
+        "amenity": "parking",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5003814,
+          51.9762134
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1536027584",
+      "properties": {
+        "@id": "way/1536027584",
+        "amenity": "parking",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.510817,
+          51.9679341
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1536027585",
+      "properties": {
+        "@id": "way/1536027585",
+        "amenity": "parking",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5112645,
+          51.9679209
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1536027587",
+      "properties": {
+        "@id": "way/1536027587",
+        "amenity": "parking",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.511682,
+          51.9679058
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1536027588",
+      "properties": {
+        "@id": "way/1536027588",
+        "amenity": "parking",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.510382,
+          51.9680231
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1536027589",
+      "properties": {
+        "@id": "way/1536027589",
+        "amenity": "parking",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5103562,
+          51.9677547
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1536027591",
+      "properties": {
+        "@id": "way/1536027591",
+        "amenity": "parking",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5110482,
+          51.9668678
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1536027592",
+      "properties": {
+        "@id": "way/1536027592",
+        "amenity": "parking",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5120214,
+          51.9667456
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1536027593",
+      "properties": {
+        "@id": "way/1536027593",
+        "amenity": "parking",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.51206,
+          51.9674337
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1536027596",
+      "properties": {
+        "@id": "way/1536027596",
+        "amenity": "parking",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5116116,
+          51.9670263
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1536027597",
+      "properties": {
+        "@id": "way/1536027597",
+        "amenity": "parking",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5115583,
+          51.9668924
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1536027598",
+      "properties": {
+        "@id": "way/1536027598",
+        "amenity": "parking",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.510944,
+          51.9670112
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1536027599",
+      "properties": {
+        "@id": "way/1536027599",
+        "amenity": "parking",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5105594,
+          51.9671095
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1536027600",
+      "properties": {
+        "@id": "way/1536027600",
+        "amenity": "parking",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5104532,
+          51.9673623
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1536027601",
+      "properties": {
+        "@id": "way/1536027601",
+        "amenity": "parking",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5105578,
+          51.967739
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1536032910",
+      "properties": {
+        "@id": "way/1536032910",
+        "amenity": "parking",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5062866,
+          51.967568
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1536032911",
+      "properties": {
+        "@id": "way/1536032911",
+        "amenity": "parking",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5067592,
+          51.9674476
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1536033001",
+      "properties": {
+        "@id": "way/1536033001",
+        "amenity": "parking",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5047566,
+          51.9703647
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1536271506",
+      "properties": {
+        "@id": "way/1536271506",
+        "amenity": "parking",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5187415,
+          51.9563067
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1536271650",
+      "properties": {
+        "@id": "way/1536271650",
+        "amenity": "parking",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5142327,
+          51.9678868
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1536343379",
+      "properties": {
+        "@id": "way/1536343379",
+        "amenity": "parking",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5318612,
+          51.9782313
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1536343380",
+      "properties": {
+        "@id": "way/1536343380",
+        "amenity": "parking",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5326097,
+          51.9783117
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1536343381",
+      "properties": {
+        "@id": "way/1536343381",
+        "amenity": "parking",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5317299,
+          51.9783959
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1536343382",
+      "properties": {
+        "@id": "way/1536343382",
+        "amenity": "parking",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5309577,
+          51.9785027
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1536928021",
+      "properties": {
+        "@id": "way/1536928021",
+        "access": "yes",
+        "amenity": "parking",
+        "capacity": "3",
+        "capacity:disabled": "2",
+        "fee": "no",
+        "orientation": "perpendicular",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.4946711,
+          51.9692088
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1536928022",
+      "properties": {
+        "@id": "way/1536928022",
+        "amenity": "parking",
+        "fee": "no",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.4947418,
+          51.969439
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1536928023",
+      "properties": {
+        "@id": "way/1536928023",
+        "amenity": "parking",
+        "capacity": "2",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.4946182,
+          51.969684
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1541273186",
+      "properties": {
+        "@id": "way/1541273186",
+        "amenity": "parking",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5083435,
+          51.9644886
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1541273187",
+      "properties": {
+        "@id": "way/1541273187",
+        "amenity": "parking",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5086547,
+          51.9644828
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1541273190",
+      "properties": {
+        "@id": "way/1541273190",
+        "amenity": "parking",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5090876,
+          51.964224
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1541341075",
+      "properties": {
+        "@id": "way/1541341075",
+        "amenity": "parking",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5187274,
+          51.9573534
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1541341093",
+      "properties": {
+        "@id": "way/1541341093",
+        "amenity": "parking",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5140008,
+          51.9632682
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1541341094",
+      "properties": {
+        "@id": "way/1541341094",
+        "amenity": "parking",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5135154,
+          51.9628024
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1541341100",
+      "properties": {
+        "@id": "way/1541341100",
+        "amenity": "parking",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5138533,
+          51.9631334
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1541341101",
+      "properties": {
+        "@id": "way/1541341101",
+        "access": "permit",
+        "amenity": "parking",
+        "fee": "no",
+        "parking": "surface",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5135947,
+          51.9618977
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1541341103",
+      "properties": {
+        "@id": "way/1541341103",
+        "amenity": "parking",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5148145,
+          51.962483
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1541341108",
+      "properties": {
+        "@id": "way/1541341108",
+        "amenity": "parking",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5153932,
+          51.9622651
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1541341109",
+      "properties": {
+        "@id": "way/1541341109",
+        "amenity": "parking",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5156616,
+          51.9626919
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1543197601",
+      "properties": {
+        "@id": "way/1543197601",
+        "amenity": "parking",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5000154,
+          51.9700211
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1543197605",
+      "properties": {
+        "@id": "way/1543197605",
+        "amenity": "parking",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.4988691,
+          51.9701417
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1543217476",
+      "properties": {
+        "@id": "way/1543217476",
+        "amenity": "parking",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5013287,
+          51.9708596
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1543217494",
+      "properties": {
+        "@id": "way/1543217494",
+        "amenity": "parking",
+        "parking": "surface",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5024913,
+          51.9714433
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1543289593",
+      "properties": {
+        "@id": "way/1543289593",
+        "amenity": "parking",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.502251,
+          51.973273
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1543289660",
+      "properties": {
+        "@id": "way/1543289660",
+        "amenity": "parking",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5039334,
+          51.9694482
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1543289687",
+      "properties": {
+        "@id": "way/1543289687",
+        "amenity": "parking",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.504657,
+          51.9701139
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1543289688",
+      "properties": {
+        "@id": "way/1543289688",
+        "amenity": "parking",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5045856,
+          51.96992
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1543289701",
+      "properties": {
+        "@id": "way/1543289701",
+        "amenity": "parking",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5036599,
+          51.9700209
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1543289705",
+      "properties": {
+        "@id": "way/1543289705",
+        "amenity": "parking",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5034007,
+          51.9705955
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1543899188",
+      "properties": {
+        "@id": "way/1543899188",
+        "amenity": "parking",
+        "capacity": "10",
+        "capacity:disabled": "1",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5064644,
+          51.9704817
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1543899198",
+      "properties": {
+        "@id": "way/1543899198",
+        "amenity": "parking",
+        "capacity": "7",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5064249,
+          51.9708007
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1543899224",
+      "properties": {
+        "@id": "way/1543899224",
+        "amenity": "parking",
+        "capacity": "2",
+        "capacity:disabled": "2",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5033363,
+          51.9684055
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1543899227",
+      "properties": {
+        "@id": "way/1543899227",
+        "amenity": "parking",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5027991,
+          51.9683033
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1543899229",
+      "properties": {
+        "@id": "way/1543899229",
+        "amenity": "parking",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5021997,
+          51.9681956
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1543899268",
+      "properties": {
+        "@id": "way/1543899268",
+        "amenity": "parking",
+        "capacity": "2",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5014617,
+          51.9674373
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1543899269",
+      "properties": {
+        "@id": "way/1543899269",
+        "amenity": "parking",
+        "capacity": "1",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.501343,
+          51.9674466
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1543899270",
+      "properties": {
+        "@id": "way/1543899270",
+        "amenity": "parking",
+        "capacity": "4",
+        "capacity:disabled": "1",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5014032,
+          51.9676776
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1543899271",
+      "properties": {
+        "@id": "way/1543899271",
+        "amenity": "parking",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5012541,
+          51.9682223
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1543899272",
+      "properties": {
+        "@id": "way/1543899272",
+        "amenity": "parking",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5012177,
+          51.9683847
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1543899273",
+      "properties": {
+        "@id": "way/1543899273",
+        "amenity": "parking",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5010965,
+          51.9684962
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1543899274",
+      "properties": {
+        "@id": "way/1543899274",
+        "amenity": "parking",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5010421,
+          51.9687373
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1543899275",
+      "properties": {
+        "@id": "way/1543899275",
+        "amenity": "parking",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5009846,
+          51.9689987
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1543899276",
+      "properties": {
+        "@id": "way/1543899276",
+        "amenity": "parking",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5009243,
+          51.9692671
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1543899278",
+      "properties": {
+        "@id": "way/1543899278",
+        "amenity": "parking",
+        "capacity": "2",
+        "capacity:disabled": "1",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.501487,
+          51.9673384
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1543899280",
+      "properties": {
+        "@id": "way/1543899280",
+        "amenity": "parking",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.501401,
+          51.9672176
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1543899285",
+      "properties": {
+        "@id": "way/1543899285",
+        "amenity": "parking",
+        "capacity": "3",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.501587,
+          51.9669286
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1543899287",
+      "properties": {
+        "@id": "way/1543899287",
+        "amenity": "parking",
+        "capacity": "2",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5016053,
+          51.9668505
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1543899288",
+      "properties": {
+        "@id": "way/1543899288",
+        "amenity": "parking",
+        "capacity": "2",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.501622,
+          51.9667826
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1543899289",
+      "properties": {
+        "@id": "way/1543899289",
+        "amenity": "parking",
+        "capacity": "3",
+        "capacity:disabled": "1",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5016431,
+          51.9666826
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1543899291",
+      "properties": {
+        "@id": "way/1543899291",
+        "amenity": "parking",
+        "capacity": "2",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5016623,
+          51.966599
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1543899293",
+      "properties": {
+        "@id": "way/1543899293",
+        "amenity": "parking",
+        "capacity:disabled": "1",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5016886,
+          51.9664735
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1543899299",
+      "properties": {
+        "@id": "way/1543899299",
+        "amenity": "parking",
+        "capacity": "3",
+        "capacity:disabled": "1",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5018434,
+          51.9658142
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1543899301",
+      "properties": {
+        "@id": "way/1543899301",
+        "amenity": "parking",
+        "capacity": "4",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5018735,
+          51.9656525
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1543899307",
+      "properties": {
+        "@id": "way/1543899307",
+        "amenity": "parking",
+        "capacity": "5",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5020771,
+          51.9648319
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1543899331",
+      "properties": {
+        "@id": "way/1543899331",
+        "amenity": "parking",
+        "parking": "surface",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5011032,
+          51.9663533
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1543899336",
+      "properties": {
+        "@id": "way/1543899336",
+        "amenity": "parking",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5007728,
+          51.970418
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1543899337",
+      "properties": {
+        "@id": "way/1543899337",
+        "amenity": "parking",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5016117,
+          51.9643319
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1544020576",
+      "properties": {
+        "@id": "way/1544020576",
+        "amenity": "parking",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5023975,
+          51.964085
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1544020582",
+      "properties": {
+        "@id": "way/1544020582",
+        "amenity": "parking",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5014291,
+          51.962893
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1544020583",
+      "properties": {
+        "@id": "way/1544020583",
+        "amenity": "parking",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5012898,
+          51.9622507
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1544020584",
+      "properties": {
+        "@id": "way/1544020584",
+        "amenity": "parking",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5020509,
+          51.9623289
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1544020651",
+      "properties": {
+        "@id": "way/1544020651",
+        "amenity": "parking",
+        "capacity": "12",
+        "capacity:disabled": "0",
+        "orientation": "perpendicular",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5059392,
+          51.96288
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1544020662",
+      "properties": {
+        "@id": "way/1544020662",
+        "amenity": "parking",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5068544,
+          51.9640342
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1544020683",
+      "properties": {
+        "@id": "way/1544020683",
+        "amenity": "parking",
+        "orientation": "perpendicular",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5038101,
+          51.9650122
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1544020684",
+      "properties": {
+        "@id": "way/1544020684",
+        "amenity": "parking",
+        "orientation": "parallel",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5039344,
+          51.9647852
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1544020687",
+      "properties": {
+        "@id": "way/1544020687",
+        "amenity": "parking",
+        "capacity": "1",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5054006,
+          51.9647881
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1544020702",
+      "properties": {
+        "@id": "way/1544020702",
+        "amenity": "parking",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5068699,
+          51.9609679
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1544020759",
+      "properties": {
+        "@id": "way/1544020759",
+        "amenity": "parking",
+        "orientation": "parallel",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5052214,
+          51.9627898
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1544020760",
+      "properties": {
+        "@id": "way/1544020760",
+        "amenity": "parking",
+        "capacity:disabled": "1",
+        "orientation": "parallel",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5051258,
+          51.9629294
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1544331528",
+      "properties": {
+        "@id": "way/1544331528",
+        "amenity": "parking",
+        "capacity:disabled": "1",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5076285,
+          51.9630987
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1544331530",
+      "properties": {
+        "@id": "way/1544331530",
+        "amenity": "parking",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5081431,
+          51.9627814
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1544331546",
+      "properties": {
+        "@id": "way/1544331546",
+        "amenity": "parking",
+        "operator": "Przychodnia zdrowia ESKULAP",
+        "operator:type": "private",
+        "parking": "surface",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5089753,
+          51.9618883
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1544331579",
+      "properties": {
+        "@id": "way/1544331579",
+        "amenity": "parking",
+        "orientation": "perpendicular",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5091559,
+          51.9625903
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1544331611",
+      "properties": {
+        "@id": "way/1544331611",
+        "amenity": "parking",
+        "orientation": "parallel",
+        "parking": "street_side",
+        "surface": "asphalt",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.4974819,
+          51.9681995
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1544547293",
+      "properties": {
+        "@id": "way/1544547293",
+        "amenity": "parking",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.4887809,
+          51.9688573
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1544547294",
+      "properties": {
+        "@id": "way/1544547294",
+        "amenity": "parking",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.4887172,
+          51.9691785
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1544547334",
+      "properties": {
+        "@id": "way/1544547334",
+        "amenity": "parking",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.496705,
+          51.9676998
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1544619994",
+      "properties": {
+        "@id": "way/1544619994",
+        "amenity": "parking",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.4993525,
+          51.9682166
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1544619995",
+      "properties": {
+        "@id": "way/1544619995",
+        "amenity": "parking",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.4990355,
+          51.9682208
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1544619996",
+      "properties": {
+        "@id": "way/1544619996",
+        "amenity": "parking",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.4988297,
+          51.968219
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1544619997",
+      "properties": {
+        "@id": "way/1544619997",
+        "amenity": "parking",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.4996249,
+          51.9682792
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1544619998",
+      "properties": {
+        "@id": "way/1544619998",
+        "amenity": "parking",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.4998981,
+          51.9682784
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1544619999",
+      "properties": {
+        "@id": "way/1544619999",
+        "amenity": "parking",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.4990933,
+          51.9682885
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1544620029",
+      "properties": {
+        "@id": "way/1544620029",
+        "amenity": "parking",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5023502,
+          51.9705996
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1544620030",
+      "properties": {
+        "@id": "way/1544620030",
+        "amenity": "parking",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5025002,
+          51.9702913
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1544620031",
+      "properties": {
+        "@id": "way/1544620031",
+        "amenity": "parking",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5021554,
+          51.9702025
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1544620032",
+      "properties": {
+        "@id": "way/1544620032",
+        "amenity": "parking",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5024741,
+          51.9701489
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1544620041",
+      "properties": {
+        "@id": "way/1544620041",
+        "amenity": "parking",
+        "capacity": "1",
+        "capacity:disabled": "1",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5007035,
+          51.9724181
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1544655344",
+      "properties": {
+        "@id": "way/1544655344",
+        "access": "private",
+        "amenity": "parking",
+        "operator": "PKP",
+        "parking": "surface",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.4946917,
+          51.968078
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1544655345",
+      "properties": {
+        "@id": "way/1544655345",
+        "access": "private",
+        "amenity": "parking",
+        "operator": "PKP",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.4946984,
+          51.9682232
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1544655346",
+      "properties": {
+        "@id": "way/1544655346",
+        "access": "private",
+        "amenity": "parking",
+        "operator": "PKP",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.4947071,
+          51.9685145
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1544655347",
+      "properties": {
+        "@id": "way/1544655347",
+        "access": "private",
+        "amenity": "parking",
+        "operator": "PKP",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.4946895,
+          51.9683762
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1544655352",
+      "properties": {
+        "@id": "way/1544655352",
+        "amenity": "parking",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.4935117,
+          51.969223
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1544678501",
+      "properties": {
+        "@id": "way/1544678501",
+        "amenity": "parking",
+        "capacity": "2",
+        "capacity:disabled": "0",
+        "operator": "Orlen",
+        "parking": "surface",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.4883572,
+          51.9802449
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1544678502",
+      "properties": {
+        "@id": "way/1544678502",
+        "amenity": "parking",
+        "capacity": "2",
+        "capacity:disabled": "0",
+        "operator": "Orlen",
+        "parking": "surface",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.4883819,
+          51.9801641
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1544678601",
+      "properties": {
+        "@id": "way/1544678601",
+        "amenity": "parking",
+        "orientation": "perpendicular",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.4899112,
+          51.9802323
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1544678602",
+      "properties": {
+        "@id": "way/1544678602",
+        "amenity": "parking",
+        "orientation": "perpendicular",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.4895753,
+          51.9804063
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1544678603",
+      "properties": {
+        "@id": "way/1544678603",
+        "amenity": "parking",
+        "orientation": "parallel",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.4892368,
+          51.9808874
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1544678609",
+      "properties": {
+        "@id": "way/1544678609",
+        "amenity": "parking",
+        "orientation": "perpendicular",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.4901072,
+          51.9804398
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1544678621",
+      "properties": {
+        "@id": "way/1544678621",
+        "amenity": "parking",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.4886438,
+          51.9816498
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1544942729",
+      "properties": {
+        "@id": "way/1544942729",
+        "amenity": "parking",
+        "orientation": "parallel",
+        "parking": "street_side",
+        "surface": "grass_paver",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5055452,
+          51.9828151
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1544942731",
+      "properties": {
+        "@id": "way/1544942731",
+        "amenity": "parking",
+        "orientation": "parallel",
+        "parking": "street_side",
+        "surface": "grass_paver",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5064966,
+          51.9824071
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1544942736",
+      "properties": {
+        "@id": "way/1544942736",
+        "amenity": "parking",
+        "orientation": "parallel",
+        "parking": "street_side",
+        "surface": "grass_paver",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5083688,
+          51.9816194
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1544942737",
+      "properties": {
+        "@id": "way/1544942737",
+        "amenity": "parking",
+        "orientation": "parallel",
+        "parking": "street_side",
+        "surface": "grass_paver",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5091101,
+          51.9813149
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1558533046",
+      "properties": {
+        "@id": "way/1558533046",
+        "amenity": "parking",
+        "parking": "surface",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.514434,
+          51.9686512
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1808880594",
+      "properties": {
+        "@id": "node/1808880594",
+        "amenity": "parking"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.3092634,
+          50.5685825
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5053793246",
+      "properties": {
+        "@id": "node/5053793246",
+        "amenity": "parking"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.2827919,
+          50.6041377
+        ]
+      }
+    }
+  ]
+}
