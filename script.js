@@ -17,6 +17,9 @@ document.addEventListener('DOMContentLoaded', () => {
     attribution: '&copy; OpenStreetMap'
   }).addTo(map);
 
+  // Twarde zablokowanie ewentualnych popupów
+  map.on('popupopen', e => e.popup.remove());
+
   setTimeout(() => map.invalidateSize(), 200);
 
   const typeMeta = {
@@ -28,12 +31,13 @@ document.addEventListener('DOMContentLoaded', () => {
   let parkings = [];
   let currentFilter = 'all';
   let editMode = true; // start w trybie edycji; kliknij przycisk, żeby zablokować
-  let manualOverrides = loadOverrides();
+  let fileOverrides = {};
+  let localOverrides = loadLocalOverrides();
 
   const markerLayer = L.layerGroup().addTo(map);
   const cardsContainer = document.getElementById('cardsContainer');
 
-  function loadOverrides() {
+  function loadLocalOverrides() {
     try {
       return JSON.parse(localStorage.getItem(STORAGE_KEY) || '{}');
     } catch {
@@ -41,53 +45,81 @@ document.addEventListener('DOMContentLoaded', () => {
     }
   }
 
-  function saveOverrides() {
+  function saveLocalOverrides() {
     try {
-      localStorage.setItem(STORAGE_KEY, JSON.stringify(manualOverrides));
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(localOverrides));
     } catch {
       // ignoruj błędy storage
     }
+  }
+
+  function getMergedOverrides() {
+    return { ...fileOverrides, ...localOverrides };
   }
 
   function makePointKey(coords) {
     return `${coords[0].toFixed(5)},${coords[1].toFixed(5)}`;
   }
 
-  // Pasek narzędzi: blokada klikania + eksport + reset
-  const header = document.querySelector('header');
-  const controlsWrap = document.createElement('div');
-  controlsWrap.style.display = 'flex';
-  controlsWrap.style.gap = '8px';
-  controlsWrap.style.flexWrap = 'wrap';
+  // Pływający panel edycji nad mapą (zawsze widoczny)
+  const panel = document.createElement('div');
+  panel.style.cssText = [
+    'position:fixed',
+    'right:16px',
+    'bottom:16px',
+    'z-index:2000',
+    'display:flex',
+    'flex-wrap:wrap',
+    'align-items:center',
+    'gap:8px',
+    'padding:10px 12px',
+    'border-radius:12px',
+    'background:#0f172a',
+    'color:#f8fafc',
+    'box-shadow:0 10px 25px rgba(0,0,0,0.35)',
+    'font-family:system-ui,-apple-system,sans-serif',
+    'font-size:13px'
+  ].join(';');
 
-  const toggleEditBtn = document.createElement('button');
-  toggleEditBtn.type = 'button';
-  toggleEditBtn.className = 'pill active';
+  const statusSpan = document.createElement('span');
+  statusSpan.style.opacity = '0.85';
 
-  const exportBtn = document.createElement('button');
-  exportBtn.type = 'button';
-  exportBtn.className = 'pill';
-  exportBtn.textContent = 'Pobierz JSON';
+  const makeBtn = (text, bg = '#1e293b') => {
+    const btn = document.createElement('button');
+    btn.type = 'button';
+    btn.textContent = text;
+    btn.style.cssText = [
+      'border:1px solid #334155',
+      `background:${bg}`,
+      'color:#f8fafc',
+      'padding:6px 10px',
+      'border-radius:8px',
+      'cursor:pointer',
+      'font-size:12px'
+    ].join(';');
+    return btn;
+  };
 
-  const resetBtn = document.createElement('button');
-  resetBtn.type = 'button';
-  resetBtn.className = 'pill';
-  resetBtn.textContent = 'Reset zmian';
+  const toggleEditBtn = makeBtn('', '#059669');
+  const exportBtn = makeBtn('Pobierz JSON');
+  const resetBtn = makeBtn('Reset');
 
-  function updateEditButtonLabel() {
+  function updatePanel() {
+    const count = Object.keys(getMergedOverrides()).length;
     toggleEditBtn.textContent = editMode ? 'Edycja: WŁ (zablokuj)' : 'Edycja: WYŁ (odblokuj)';
-    toggleEditBtn.classList.toggle('active', editMode);
+    toggleEditBtn.style.background = editMode ? '#059669' : '#334155';
+    statusSpan.textContent = `Zmian: ${count}`;
   }
-  updateEditButtonLabel();
 
   toggleEditBtn.addEventListener('click', () => {
     editMode = !editMode;
-    updateEditButtonLabel();
+    updatePanel();
     render();
   });
 
   exportBtn.addEventListener('click', () => {
-    const blob = new Blob([JSON.stringify(manualOverrides, null, 2)], { type: 'application/json' });
+    const data = JSON.stringify(getMergedOverrides(), null, 2);
+    const blob = new Blob([data], { type: 'application/json' });
     const url = URL.createObjectURL(blob);
     const a = document.createElement('a');
     a.href = url;
@@ -97,21 +129,24 @@ document.addEventListener('DOMContentLoaded', () => {
   });
 
   resetBtn.addEventListener('click', () => {
-    manualOverrides = {};
-    saveOverrides();
+    localOverrides = {};
+    saveLocalOverrides();
+    updatePanel();
     render();
   });
 
-  controlsWrap.append(toggleEditBtn, exportBtn, resetBtn);
-  if (header) header.appendChild(controlsWrap);
+  panel.append(toggleEditBtn, exportBtn, resetBtn, statusSpan);
+  document.body.appendChild(panel);
+  updatePanel();
 
   function getEffectiveType(p) {
-    return manualOverrides[p.key] || p.baseType;
+    const merged = getMergedOverrides();
+    return merged[p.key] || p.baseType;
   }
 
   function render() {
     markerLayer.clearLayers();
-    cardsContainer.innerHTML = '';
+    if (cardsContainer) cardsContainer.innerHTML = '';
 
     const enriched = parkings.map(p => ({ ...p, type: getEffectiveType(p) }));
     const filtered = enriched.filter(p => currentFilter === 'all' || p.type === currentFilter);
@@ -120,44 +155,55 @@ document.addEventListener('DOMContentLoaded', () => {
       const meta = typeMeta[p.type] || typeMeta.free;
 
       const marker = L.circleMarker(p.coords, {
-        radius: 8,
-        color: '#ffffff',
-        weight: 1.5,
+        radius: editMode ? 9 : 8,
+        color: editMode ? '#0f172a' : '#ffffff',
+        weight: editMode ? 2 : 1.5,
         fillColor: meta.color,
         fillOpacity: 0.92,
         interactive: editMode
       }).addTo(markerLayer);
 
       if (editMode) {
-        marker.on('click', () => {
+        marker.on('click', e => {
+          L.DomEvent.stopPropagation(e);
           const current = getEffectiveType(p);
           const next = CYCLE[(CYCLE.indexOf(current) + 1) % CYCLE.length];
-          manualOverrides[p.key] = next;
-          saveOverrides();
+          localOverrides[p.key] = next;
+          saveLocalOverrides();
+          updatePanel();
           render();
         });
       }
 
-      const card = document.createElement('article');
-      card.className = 'card';
-      card.innerHTML = `
-        <div>
-          <h3>${p.name}</h3>
-          <p>${p.info}</p>
-        </div>
-        <span class="badge ${p.type}">${meta.label}</span>
-      `;
-      card.addEventListener('click', () => {
-        map.setView(p.coords, 17);
-      });
-      cardsContainer.appendChild(card);
+      if (cardsContainer) {
+        const card = document.createElement('article');
+        card.className = 'card';
+        card.innerHTML = `
+          <div>
+            <h3>${p.name}</h3>
+            <p>${p.info}</p>
+          </div>
+          <span class="badge ${p.type}">${meta.label}</span>
+        `;
+        card.addEventListener('click', () => {
+          map.setView(p.coords, 17);
+        });
+        cardsContainer.appendChild(card);
+      }
     });
   }
 
-  // 2. Wczytanie parkingów z parkingi.geojson
-  fetch('parkingi.geojson')
-    .then(res => res.json())
-    .then(data => {
+  // 2. Wczytanie parkingów + opcjonalnych stałych nadpisań z repozytorium
+  Promise.all([
+    fetch('parkingi.geojson').then(res => res.json()),
+    fetch('parking-overrides.json')
+      .then(res => (res.ok ? res.json() : {}))
+      .catch(() => ({}))
+  ])
+    .then(([data, overridesFromFile]) => {
+      fileOverrides = overridesFromFile && typeof overridesFromFile === 'object' ? overridesFromFile : {};
+      updatePanel();
+
       const features = data.features || [];
 
       parkings = features
@@ -201,7 +247,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
           return {
             key: makePointKey(coords),
-            name: p.name || p['addr:street'] || 'Parking',
+            name: p.name || p['addr:street'] || 'Parking (OSM)',
             baseType,
             coords,
             info: details.join(' • ')
@@ -212,7 +258,9 @@ document.addEventListener('DOMContentLoaded', () => {
       render();
     })
     .catch(() => {
-      cardsContainer.innerHTML = '<p>Nie udało się wczytać pliku parkingi.geojson.</p>';
+      if (cardsContainer) {
+        cardsContainer.innerHTML = '<p>Nie udało się wczytać pliku parkingi.geojson.</p>';
+      }
     });
 
   // 3. Filtry
@@ -243,15 +291,16 @@ document.addEventListener('DOMContentLoaded', () => {
       const center = map.getCenter();
       const coords = [center.lat, center.lng];
       const key = makePointKey(coords);
-      const chosenType = document.getElementById('newType').value || 'free';
-      manualOverrides[key] = chosenType;
-      saveOverrides();
+      const chosenType = document.getElementById('newType')?.value || 'free';
+      localOverrides[key] = chosenType;
+      saveLocalOverrides();
+      updatePanel();
 
       parkings.unshift({
         key,
-        name: document.getElementById('newName').value,
+        name: document.getElementById('newName')?.value || 'Zgłoszony parking',
         baseType: chosenType,
-        info: document.getElementById('newInfo').value,
+        info: document.getElementById('newInfo')?.value || 'Zgłoszenie użytkownika',
         coords
       });
       e.target.reset();
