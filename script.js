@@ -22,7 +22,7 @@ document.addEventListener('DOMContentLoaded', () => {
     paid: { label: 'Płatny / 1h free', color: '#EF4444' }
   };
 
-  // Strefy oznaczone na podstawie Twoich zrzutów ekranu
+  // Strefy oznaczone na podstawie zrzutów ekranu
   const paidZones = [
     { name: 'Galeria Jarocińska / Wrocławska', lat: 51.9705, lng: 17.4985, radius: 0.0035 },
     { name: 'Śródmiejska', lat: 51.9725, lng: 17.4995, radius: 0.004 },
@@ -94,7 +94,6 @@ document.addEventListener('DOMContentLoaded', () => {
           const geom = f.geometry;
           if (!geom) return null;
 
-          // Obsługa punktów (Point) oraz obrysów parkingów (Polygon / MultiPolygon)
           let coords = null;
           if (geom.type === 'Point') {
             coords = [geom.coordinates[1], geom.coordinates[0]];
@@ -127,3 +126,49 @@ document.addEventListener('DOMContentLoaded', () => {
           const name = p.name || p['addr:street'] || (matchedZone ? `Parking – ${matchedZone.name}` : 'Parking (OSM)');
           const details = [feeText];
           if (p.access) details.push(`dostęp: ${p.access}`);
+          if (p.capacity) details.push(`miejsca: ${p.capacity}`);
+
+          return {
+            name,
+            type,
+            coords,
+            info: details.join(' • ')
+          };
+        })
+        .filter(Boolean);
+
+      render();
+    })
+    .catch(() => {
+      cardsContainer.innerHTML = '<p>Nie udało się wczytać pliku parkingi.geojson.</p>';
+    });
+
+  // 3. Filtry
+  document.querySelectorAll('.pill').forEach(pill => {
+    pill.addEventListener('click', () => {
+      document.querySelectorAll('.pill').forEach(p => p.classList.remove('active'));
+      pill.classList.add('active');
+      currentFilter = pill.dataset.filter;
+      render();
+    });
+  });
+
+  // 4. Modal "Zgłoś miejsce"
+  const modal = document.getElementById('modal');
+  document.getElementById('openModalBtn').addEventListener('click', () => modal.classList.remove('hidden'));
+  document.getElementById('closeModalBtn').addEventListener('click', () => modal.classList.add('hidden'));
+
+  document.getElementById('addParkingForm').addEventListener('submit', e => {
+    e.preventDefault();
+    const center = map.getCenter();
+    parkings.unshift({
+      name: document.getElementById('newName').value,
+      type: document.getElementById('newType').value,
+      info: document.getElementById('newInfo').value,
+      coords: [center.lat, center.lng]
+    });
+    e.target.reset();
+    modal.classList.add('hidden');
+    render();
+  });
+});
