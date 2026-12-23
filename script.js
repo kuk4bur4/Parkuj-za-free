@@ -22,18 +22,16 @@ document.addEventListener('DOMContentLoaded', () => {
     paid: { label: 'Płatny / 1h free', color: '#EF4444' }
   };
 
-  // Strefy ZIELONE (darmowe 24h – najwyższy priorytet)
+  // Strefy ZIELONE (lewy okrąg: dworzec / Ceglana / Dworcowa / Sienkiewicza / Moniuszki)
   const freeZones = [
-    { name: 'Kościół pw. Chrystusa Króla / Paderewskiego', lat: 51.9665, lng: 17.5085, radius: 0.0012 },
-    { name: 'Skwer Pamięci / Multi Kebab', lat: 51.9690, lng: 17.4922, radius: 0.0009 },
-    { name: 'Wrocławska 41–49a (Duży Ben / Neonet)', lat: 51.9698, lng: 17.4932, radius: 0.0011 },
-    { name: 'Wrocławska 30–40 (Pl. Klinkowskiego)', lat: 51.9708, lng: 17.4942, radius: 0.0011 }
+    { name: 'Dworzec / Ceglana / Dworcowa', lat: 51.9668, lng: 17.4962, radius: 0.0032 },
+    { name: 'Sienkiewicza / Moniuszki', lat: 51.9685, lng: 17.4998, radius: 0.0024 }
   ];
 
-  // Strefy ŻÓŁTO-POMARAŃCZOWE (po 18:00 / weekend)
+  // Strefy ŻÓŁTE (prawy okrąg: odcinek Wrocławskiej przy Generała)
   const eveningZones = [
-    { name: 'Sienkiewicza / Moniuszki / Dworcowa / PKS', lat: 51.9673, lng: 17.4988, radius: 0.0028 },
-    { name: 'Stanisława Staszica (Al. Niepodległości – Chopina)', lat: 51.9708, lng: 17.5028, radius: 0.0014 }
+    { name: 'Wrocławska (południe / Generała)', lat: 51.9672, lng: 17.4932, radius: 0.0026 },
+    { name: 'Wrocławska 30–54a', lat: 51.9696, lng: 17.4934, radius: 0.0018 }
   ];
 
   // Strefy CZERWONE (płatne / 1h za darmo)
