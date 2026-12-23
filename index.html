@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ParkujZaFree – Gdzie zaparkować za darmo?</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="logo">🅿️ ParkujZaFree</div>
+    <nav>
+      <a href="#mapa">Mapa</a>
+      <a href="#lista">Lista parkingów</a>
+      <a href="#zasady">Zasady stref</a>
+    </nav>
+    <button class="btn-primary">Zgłoś miejsce</button>
+  </header>
+
+  <main class="container">
+    <h1>Gdzie zaparkować za darmo?</h1>
+
+    <div class="filters">
+      <button class="pill active" data-filter="all">Wszystkie</button>
+      <button class="pill" data-filter="free">Darmowe 24h</button>
+      <button class="pill" data-filter="evening">Po 18:00</button>
+      <button class="pill" data-filter="paid">Płatne</button>
+    </div>
+
+    <section id="mapa" class="map-placeholder">
+      <p>Tu w kolejnym kroku podepniemy mapę (np. Leaflet.js z OpenStreetMap)</p>
+    </section>
+
+    <section id="lista" class="parking-list">
+      <article class="card" data-type="free">
+        <div>
+          <h3>Parking przy Bibliotece Miejskiej</h3>
+          <p>150 m stąd • Bezpłatny postój bez ograniczeń czasowych.</p>
+        </div>
+        <span class="badge free">Darmowy 24h</span>
+      </article>
+
+      <article class="card" data-type="evening">
+        <div>
+          <h3>Plac Wolności (Strefa B)</h3>
+          <p>320 m stąd • Darmowy od 18:00 do 8:00 oraz w weekendy.</p>
+        </div>
+        <span class="badge evening">Po 18:00</span>
+      </article>
+
+      <article class="card" data-type="paid">
+        <div>
+          <h3>Parking przy Dworcu</h3>
+          <p>480 m stąd • Strefa płatna w dni robocze 8:00–18:00.</p>
+        </div>
+        <span class="badge paid">Płatny</span>
+      </article>
+    </section>
+
+    <section id="zasady" class="rules">
+      <h2>Zasady stref</h2>
+      <p>Zielony – bezpłatnie 24/7, żółty – darmowy wieczorem i w weekendy, czerwony – strefa płatna.</p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    ParkujZaFree • Projekt na laboratoria
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
