@@ -11,6 +11,9 @@ document.addEventListener('DOMContentLoaded', () => {
   const CYCLE = ['free', 'evening', 'paid'];
 
   // 1. Inicjalizacja mapy – centrum Jarocina
+  const mapEl = document.getElementById('mapa');
+  if (!mapEl) return;
+
   const map = L.map('mapa').setView([51.972, 17.500], 14);
 
   L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
@@ -30,7 +33,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
   let parkings = [];
   let currentFilter = 'all';
-  let editMode = true; // start w trybie edycji; kliknij przycisk, żeby zablokować
+  let editMode = true;
   let fileOverrides = {};
   let localOverrides = loadLocalOverrides();
 
@@ -263,15 +266,13 @@ document.addEventListener('DOMContentLoaded', () => {
       }
     });
 
-  // 3. Filtry
-  document.querySelectorAll('.pill').forEach(pill => {
-    if (!pill.dataset.filter) return;
+  // 3. Filtry (bezpieczne podpięcie tylko tam, gdzie element istnieje)
+  const filterPills = document.querySelectorAll('.pill[data-filter]');
+  filterPills.forEach(pill => {
     pill.addEventListener('click', () => {
-      document.querySelectorAll('.pill').forEach(p => {
-        if (p.dataset.filter) p.classList.remove('active');
-      });
+      filterPills.forEach(p => p.classList.remove('active'));
       pill.classList.add('active');
-      currentFilter = pill.dataset.filter;
+      currentFilter = pill.dataset.filter || 'all';
       render();
     });
   });
@@ -304,7 +305,7 @@ document.addEventListener('DOMContentLoaded', () => {
         coords
       });
       e.target.reset();
-      modal.classList.add('hidden');
+      if (modal) modal.classList.add('hidden');
       render();
     });
   }
