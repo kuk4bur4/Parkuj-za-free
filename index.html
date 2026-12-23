@@ -1,6 +1,5 @@
 <!DOCTYPE html>
 <html lang="pl">
-  
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -16,18 +15,26 @@
       <a href="#lista">Lista parkingów</a>
       <a href="#zasady">Zasady stref</a>
     </nav>
-    <button id="openModalBtn" class="btn-primary">Zgłoś miejsce</button>
+    <button id="openModalBtn" type="button" class="btn-primary">Zgłoś miejsce</button>
   </header>
 
   <main class="container">
-    <h1>Gdzie zaparkować za darmo w Jarocinie?</h1>
-    <p class="subtitle">Mapa parkingów i stref postoju – Jarocin i powiat jarociński</p>
+    <div class="hero-row">
+      <div>
+        <h1>Gdzie zaparkować za darmo w Jarocinie?</h1>
+        <p class="subtitle">Mapa parkingów i stref postoju – Jarocin i powiat jarociński</p>
 
-    <div class="filters">
-      <button class="pill active" data-filter="all">Wszystkie</button>
-      <button class="pill" data-filter="free">Darmowe 24h</button>
-      <button class="pill" data-filter="evening">Po 18:00 / weekend</button>
-      <button class="pill" data-filter="paid">Płatne</button>
+        <div class="filters">
+          <button type="button" class="pill active" data-filter="all">Wszystkie</button>
+          <button type="button" class="pill" data-filter="free">Darmowe 24h</button>
+          <button type="button" class="pill" data-filter="evening">Po 18:00 / weekend</button>
+          <button type="button" class="pill" data-filter="paid">Płatne</button>
+        </div>
+      </div>
+
+      <div class="coat-of-arms" aria-label="Herb Jarocina">
+        <img src="herb-jarocina.png" alt="Herb Jarocina" />
+      </div>
     </div>
 
     <div id="mapa" class="map-box"></div>
@@ -47,17 +54,32 @@
     </section>
   </main>
 
-  <div id="modal" class="modal hidden">
+  <div id="modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
     <div class="modal-content">
-      <h2>Zgłoś nowe miejsce</h2>
+      <h2 id="modalTitle">Zgłoś nowe miejsce</h2>
       <form id="addParkingForm">
-        <label>Nazwa parkingu / ulica</label>
+        <label for="newName">Nazwa parkingu / ulica</label>
         <input type="text" id="newName" required placeholder="np. Parking przy parku" />
 
-        <label>Rodzaj strefy</label>
+        <label for="newType">Rodzaj strefy</label>
         <select id="newType">
           <option value="free">Darmowy 24h</option>
-          <option value="evening">Darmowy po 18
-<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+          <option value="evening">Darmowy po 18:00 / weekend</option>
+          <option value="paid">Płatny</option>
+        </select>
+
+        <label for="newInfo">Opis</label>
+        <input type="text" id="newInfo" placeholder="np. wjazd od ul. Wrocławskiej" />
+
+        <div style="display:flex;gap:8px;margin-top:14px;">
+          <button type="submit" class="pill active">Dodaj</button>
+          <button id="closeModalBtn" type="button" class="pill">Zamknij</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
   <script src="script.js"></script>
 </body>
+</html>
